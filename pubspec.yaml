@@ -1,0 +1,31 @@
+name: ubit_hub
+description: UBIT Student Hub - Campus application for updates, marketplace, and profile management.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/building.png
+    - assets/images/registration.jpg
+    - assets/images/career.jpg
+    - assets/images/ai.jpg
+    - assets/images/books1.jpg
+    - assets/images/books2.jpg
+    - assets/images/laptop.jpg
+    - assets/images/keyboard.jpg
+    - assets/images/watch.jpg
+    - assets/images/calculator.jpg
